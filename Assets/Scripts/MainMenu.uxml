@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/style.uss?fileID=7433441132597879392&amp;guid=c6bc7bf0aa0892e4b83a1554f69725e6&amp;type=3#style" />
+    <ui:VisualElement name="main-screen-wrapper" style="flex-grow: 1;">
+        <ui:VisualElement name="background-poster" class="background-poster" style="background-image: url(&quot;project://database/Assets/Materials/background.jpg?fileID=2800000&amp;guid=9b0e79313fca2e44f922855f756dcd86&amp;type=3#background&quot;);" />
+        <ui:VisualElement name="root" class="root-container">
+            <ui:VisualElement name="main-menu-content" class="main-menu-container">
+                <ui:Label text="CLUE VERSE" class="title" style="-unity-text-align: middle-center;" />
+                <ui:TextField label="TEAM ID:" name="teamNameField" />
+                <ui:Button text="BEGIN CASE" name="startButton" class="button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/style.uss?fileID=7433441132597879392&amp;guid=c6bc7bf0aa0892e4b83a1554f69725e6&amp;type=3#style" />
+    <ui:VisualElement name="root" style="flex-grow: 1; justify-content: space-between;">
+        <ui:Label text="No wires bind, yet voices flow,&#10;In this lab where silent signals go.&#10;Tune to the pulse, let patterns guide,&#10;The hidden clue within will hide." name="clueText" class="clue-label" style="white-space: normal;" />
+    </ui:VisualElement>
+</ui:UXML>

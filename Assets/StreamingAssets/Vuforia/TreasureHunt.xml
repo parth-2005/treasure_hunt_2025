@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="clue14" size="0.100000 0.110733" />
+    <ImageTarget name="clue12" size="0.100000 0.100000" />
+    <ImageTarget name="clue9" size="0.100000 0.175000" />
+    <ImageTarget name="clue13" size="0.100000 0.142857" />
+    <ImageTarget name="clue11" size="0.100000 0.200000" />
+    <ImageTarget name="clue10" size="0.100000 0.177717" />
+    <ImageTarget name="clue8" size="0.100000 0.150000" />
+    <ImageTarget name="clue4" size="0.100000 0.100000" />
+    <ImageTarget name="clue7" size="0.100000 0.100000" />
+    <ImageTarget name="clue6" size="0.100000 0.100000" />
+    <ImageTarget name="clue5" size="0.100000 0.141400" />
+    <ImageTarget name="clue2" size="0.100000 0.100000" />
+    <ImageTarget name="clue3" size="0.100000 0.100000" />
+    <ImageTarget name="clue1" size="0.100000 0.100000" />
+    <ImageTarget name="clue0" size="0.100000 0.066667" />
+  </Tracking>
+</QCARConfig>

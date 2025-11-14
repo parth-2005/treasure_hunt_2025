@@ -1,0 +1,128 @@
+:root {
+    --bg-dark: rgb(18, 10, 10);
+    --primary-accent: rgb(232, 77, 47);
+    --text-light: rgb(240, 240, 240);
+    --text-dark: rgb(51, 51, 51);
+    --ui-element-bg: rgba(25, 25, 25, 0.85);
+    --font-family-title: resource('Fonts/Oswald-Bold');
+    --font-family-body: resource('Fonts/OpenSansCondensed-Regular');
+    font-size: 30px;
+}
+
+.root-container {
+    flex-grow: 1;
+    background-color: var(--ui-element-bg);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.background-poster {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: resource('images/noir-');
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+#unity-text-input {
+    background-color: var(--ui-element-bg);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.3);
+    color: var(--text-light);
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+
+.title {
+    -unity-font: var(--font-family-title);
+    font-size: 70px;
+    letter-spacing: 2px;
+    color: var(--primary-accent);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    margin-bottom: 40px;
+}
+
+.button {
+    -unity-font: var(--font-family-body);
+    font-size: 35px;
+    background-color: transparent;
+    color: var(--primary-accent);
+    border-color: var(--primary-accent);
+    border-width: 2px;
+    border-radius: 0;
+    margin-top: 25px;
+    padding: 12px 40px;
+    transition-property: background-color, color, border-color;
+    transition-duration: 0.15s;
+}
+
+.button:hover {
+    background-color: var(--primary-accent);
+    color: var(--bg-dark);
+    border-color: var(--primary-accent);
+}
+
+TextField {
+    -unity-font: var(--font-family-body);
+    background-color: var(--ui-element-bg);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.3);
+    color: var(--text-light);
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+
+TextField:focus {
+    border-color: var(--primary-accent);
+}
+
+.clue-label {
+    -unity-font: var(--font-family-body);
+    font-size: 42px;
+    background-color: var(--ui-element-bg);
+    color: var(--text-light);
+    padding: 20px;
+    -unity-text-align: middle-center;
+    border-left: 5px solid var(--primary-accent);
+    border-radius: 0;
+    height: 20%;
+    max-height: 50%;
+    min-height: 20%;
+}
+
+.main-menu-container {
+    width: 75%;
+    max-width: 600px;
+    align-items: stretch;
+    background-color: var(--ui-element-bg);
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.game-over-container {
+    width: 75%;
+    max-width: 600px;
+    align-items: stretch;
+    background-color: var(--ui-element-bg);
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.unity-label {
+    -unity-text-align: middle-left;
+}
+
+.wrong-clue-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(0, 0, 0);
+    justify-content: center;
+    align-items: center;
+    display: none;
+}

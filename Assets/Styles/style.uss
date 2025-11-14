@@ -1,0 +1,92 @@
+/* --- Global Styles & Variables --- */
+:root {
+    /* Define colors for easy theme changes */
+    --accent-color: #00FFFF; /* Cyan */
+    --text-color: #E0E0E0;   /* Light Grey */
+    --bg-color: #1A1A2E;     /* Dark Navy/Purple */
+    --bg-transparent-dark: rgba(26, 26, 46, 0.85);
+
+    /* Set the font for the entire UI */
+    -unity-font: resource("Fonts/Exo2-Regular");
+    font-size: 30px;
+}
+
+/* --- Base Container for Screens with Backgrounds --- */
+.root-container {
+    flex-grow: 1;
+    background-color: var(--bg-color);
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Reusable Component Styles --- */
+.title {
+    font-size: 55px;
+    color: var(--accent-color);
+    -unity-font-style: bold;
+    /* Subtle glow effect */
+    text-shadow: 0 0 8px var(--accent-color);
+    margin-bottom: 40px;
+}
+
+.button {
+    background-color: transparent;
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+    border-width: 2px;
+    border-radius: 8px;
+    margin-top: 20px;
+    padding: 10px;
+    /* Smooth transition for hover effect */
+    transition-property: background-color, color;
+    transition-duration: 0.2s;
+}
+
+.button:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+/* --- Specific Styles for Main Menu --- */
+.main-menu-container {
+    width: 60%;
+}
+
+TextField {
+    background-color: transparent;
+    border-bottom-width: 2px;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-color: rgba(255, 255, 255, 0.5);
+    color: var(--text-color);
+    padding: 8px;
+}
+
+TextField:focus {
+    border-color: var(--accent-color);
+}
+
+/* --- Specific Styles for Game UI --- */
+.clue-label {
+    background-color: var(--bg-transparent-dark);
+    color: var(--text-color);
+    text-align: middle-center;
+    padding: 20px;
+    border-radius: 0 0 15px 15px; /* Rounded bottom corners */
+}
+
+/* --- Specific Styles for Game Over --- */
+.game-over-container {
+    width: 70%;
+    align-items: stretch;
+}
+
+.restart-button {
+    font-size: 50px;
+    padding: 15px;
+}
+
+#resultText {
+    text-align: center;
+}
